@@ -2,8 +2,9 @@
 
 ### LLM Engineering | Agentic AI | Data Engineering
 
-Final-year Computer Engineering student at Savitribai Pune
-University, graduating in 2027.
+Final-year Computer Engineering student at Savitribai Phule Pune University (SPPU), graduating in 2027.
+
+I have also completed a Diploma in Computer Science and Engineering (CSE).
 
 I am passionate about building intelligent AI agents,
 experimenting with Large Language Models, and developing
